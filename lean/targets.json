@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232844-3FFB-SumsOfPowerfulNumbersOfFixedOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fcadba9a980cac93fc5a3da52033c6d61b363819e0cfb3a165433ac0562a1cda",
+      "source": {
+        "revision": "95adf1e1a6c7a3e5ed300251411218540817f105",
+        "path": "README.md",
+        "sha256": "9daaa034af133deacfb8828b8aa383cc312e5068626594a1c205e8611daf9b7e",
+        "authors": [
+          "Paul Erdős",
+          "Aleksandar Ivić"
+        ],
+        "locator": "Erdős Problems, problem 1107, question statement beginning with the definition of a powerful number of order r. The note below the question identifies the 1986 Oberwolfach problem book entry and names Erdős and Ivić.",
+        "prior_credit": "Erdős and Ivić posed the general question. Erdős Problems credits D. R. Heath-Brown with the square-full case, stated separately as problem 941.\n一般问题由 Erdős 和 Ivić 提出。Erdős Problems 将平方满数特例另列为第 941 题，并将解答归于 D. R. Heath-Brown。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed integer $r \\ge 2$, is there a positive integer $N$ such that every integer $n \\ge N$ can be expressed as $n = a_1 + \\cdots + a_k$ for some $1 \\le k \\le r+1$, with each $a_i$ a positive $r$-powerful integer?",
+          "title": "Sums of Powerful Numbers for All Sufficiently Large Integers (Erdős Problem 1107)",
+          "value": "The formal statement makes explicit that the threshold may depend on the order and that every integer from that threshold onward must have a representation using at most one more summand than the order."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $r \\ge 2$，是否存在正整数 $N$，使得每个整数 $n \\ge N$ 都能写成 $n = a_1 + \\cdots + a_k$，其中 $1 \\le k \\le r+1$，且每个 $a_i$ 都是正的 $r$ 阶强幂数？",
+          "title": "充分大整数的强幂数和表示（Erdős 第 1107 题）",
+          "value": "形式化题面明确了阈值可以随阶数变化，并要求从该阈值起的每个整数都有一种表示，所用加数至多比阶数多一个。"
+        }
+      }
+    }
+  }
 }
